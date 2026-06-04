@@ -20,7 +20,7 @@ async function fixEmailIndex() {
       process.exit(1);
     }
 
-    await mongoose.connect(mongoUri);
+    await mongoose.connect( );
     console.log('✅ Connected to MongoDB');
 
     // Get the collection

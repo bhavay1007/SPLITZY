@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 
 // Connect to MongoDB - Update with your connection string
 // The MONGODB_URI should be set in your environment or .env.local file
-const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/project';
+const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://splitzyuser:bhavay1007@cluster0.d69lncp.mongodb.net/project?retryWrites=true&w=majority&appName=Cluster0';
 
 const PlanSchema = new mongoose.Schema({
   service: { type: String, required: true },

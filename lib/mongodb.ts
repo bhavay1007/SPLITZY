@@ -1,6 +1,6 @@
 import mongoose from 'mongoose';
 
-const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/project';
+const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://splitzyuser:bhavay1007@cluster0.d69lncp.mongodb.net/project?retryWrites=true&w=majority&appName=Cluster0';
 
 if (!MONGODB_URI) {
   throw new Error('Please define the MONGODB_URI environment variable in your .env.local file. See SETUP_DATABASE.md for instructions.');

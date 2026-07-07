@@ -1,4 +1,4 @@
-1. Splitzy – Shared Subscription Management
+1.   Splitzy – Shared Subscription Management
 
 Splitzy is a subscription‑sharing platform that helps groups of friends or micro-communities split the cost of services like Netflix, Spotify, YouTube Premium and similar plans.  Regular users get a guided flow to discover a group, join a free seat, pay their share, and keep track of their savings.  Admins oversee everything from a dedicated admin console where they can track revenue, drill into user behaviour, and react quickly when payments fail or a group fills up.
 
